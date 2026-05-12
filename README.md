@@ -26,7 +26,7 @@
 
 ## 📦 主要项目
 
-### 1. [RagCSDN](https://github.com/cong1ling/ragcsdn)
+### 1. [RagCSDN](https://github.com/cong1ling/rag-csdn)
 - **描述**: 此项目可用于将csdn的公开文章向量化储存，形成个人知识库，用于给AI提供回答依据
 - **特色**: 使用了数据清洗，问题改写等多种手段保证准确性
 
